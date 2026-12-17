@@ -1,0 +1,36 @@
+total deletions: 534
+deletions that are fillers: 112
+
+Top 15 deleted words:
+   mm 37
+   hmm 27
+   um 27
+   yeah 27
+   okay 19
+   uh 19
+   so 15
+   i 14
+   that 13
+   you 12
+   the 10
+   it 10
+   right 9
+   a 8
+   like 7
+
+Top 15 substitutions (reference -> model):
+   gonna -> to 13
+   twenty -> 25 3
+   programme -> program 3
+   that's -> that 2
+   and -> in 2
+   your -> you 2
+   that's -> i 2
+   are -> a 2
+   an -> there 2
+   i'd -> i'll 2
+   wanna -> to 2
+   cheapie -> cheapy 2
+   twelve -> 12 2
+   fifty -> 50 2
+   t -> tv 2

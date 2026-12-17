@@ -1,0 +1,8 @@
+speaker A : 303 words
+speaker B : 1067 words
+speaker C : 440 words
+speaker D : 804 words
+reference words: 2653
+hypothesis words: 2173
+WER: 0.309
+hits: 1888 substitutions: 231 deletions: 534 insertions: 54
