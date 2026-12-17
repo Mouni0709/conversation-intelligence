@@ -1,0 +1,3 @@
+strict WER:   0.309
+adjusted WER: 0.257
+adjusted: substitutions 193 deletions 412 insertions 46
